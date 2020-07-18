@@ -15,11 +15,12 @@ An iOS application where users can search for a GitHub account and view its foll
 • Implemented pagination on the search screen
 • Image caching
 • Use UserDefaults for saving favorite users
+• REST API 
 
 <p align="center">
-<img src="images/sakura/sakura-play.png" width="230"  title="Word Guess">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="images/sakura/sakura-win.png" width="230" title="Word Guess">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="images/sakura/sakura-example.gif" width="226" title="Word Guess">
+<img src="![](ezgif.com-video-to-gif.gif)" width="230"  title="GitHub Profiles">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="IMG_3180.PNG" width="230" title="GitHub Profiles">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="IMG_3181.PNG" width="226" title="GitHub Profiles">
 </p>
-
+![GitHub Followers](ezgif.com-video-to-gif.gif)
 
 # DarkRoom
 [DarkRoom](https://github.com/cmilr/dark-room) is a take-home project I recently completed as part of the interview process for an iOS Developer role. The basic requirements for the app were that it display ten currently showing movies and ten upcoming movies, using data from [themoviedb.org](https://www.themoviedb.org/)'s REST api. Choice of design and UI elements were left open to the developer.
