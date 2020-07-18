@@ -18,7 +18,7 @@ An iOS application where users can search for a GitHub account and view its foll
 • REST API 
 
 <p align="center">
-<img src="images/github-followers/gif" width="230"  title="GitHub Profiles">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="images/github-followers/main" width="230" title="GitHub Profiles">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="images/github-followers/no_users" width="226" title="GitHub Profiles">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="images/github-followers/user-_list" width="226" title="GitHub Profiles">
+<img src="images/github-followers/gif.gif" width="230"  title="GitHub Profiles">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="images/github-followers/main.png" width="230" title="GitHub Profiles">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="images/github-followers/no_users.PNG" width="226" title="GitHub Profiles">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="images/github-followers/user-_list.png" width="226" title="GitHub Profiles">
 </p>
 
 # DarkRoom
