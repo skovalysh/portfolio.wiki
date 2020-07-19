@@ -14,8 +14,8 @@ ZNO Test is my pet-project that im working on right now. It is an application fo
 
 # [GitHub Profiles](https://github.com/skovalysh/GitHubProfiles)
 GitHub Profiles is an MVC practice project.
-An iOS application where users can search for a GitHub account and view its followers, GitHub profile, and various info.
-The user is able to save his favorite GitHub accounts and have access to them through the Favorites tab.
+GitHub Profiles is an application where users can search for a GitHub account and view its followers, GitHub profile, and various info.
+The user can save his favorite GitHub accounts and have access to them through the Favorites tab.
 
 * Implemented programmatically without the use of storyboards.
 * No libraries used.
@@ -26,16 +26,16 @@ The user is able to save his favorite GitHub accounts and have access to them th
 * Implemented pagination on the search screen.
 * Image caching.
 * Use UserDefaults for saving favorite users.
-* REST API .
+* REST API.
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/33416429/87863341-042d6e00-c90f-11ea-96c9-a65b33884e89.jpg" width="230"  title="GitHub Profiles">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://user-images.githubusercontent.com/33416429/87863343-07285e80-c90f-11ea-820a-86d43226f652.jpg" width="230" title="GitHub Profiles">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://user-images.githubusercontent.com/33416429/87863346-08598b80-c90f-11ea-9c24-d60536cf5220.jpg" width="226" title="GitHub Profiles">
 </p>
 
 # [Twitter clone](https://github.com/skovalysh/SkovTwitter)
-Twitter clone is an MVVM (no RXSwift) practice project.
-This is fully functional clone of the Twitter application. Users can sign up / sign in. Post a tweet and add a comment. Follow and unfollow users. Receive notifications about new mentions and tweets in the "Notification tab".
-Created with Firebase backend.
+Twitter clone is an MVVM (no RxSwift) practice project.
+Twitter clone is a fully functional clone of the Twitter application. Users can sign up / sign in. Post a tweet and add a comment. Follow and unfollow users. Receive notifications about new mentions and tweets in the "Notification tab".
+Run with Firebase backend.
 
 * Implemented Firebase Auth
 * Communicate with Firebase database (read\write)
