@@ -8,7 +8,7 @@ ZNO Test is my pet-project that im working on right now. It is an application fo
 
 * MVP (Model-View-Presenter) architecture
 * Realm database
-* Fully programmatic UI 
+* Fully programmatically UI 
 * Firebase backend
 
 <img src="https://user-images.githubusercontent.com/33416429/87863994-23c89480-c917-11ea-8994-78a559d37c37.jpg
