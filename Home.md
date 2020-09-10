@@ -13,8 +13,9 @@ ZNO Test is my pet-project that im working on right now. It is an application fo
 
 </p>
 
-# [Straight Ur Back](https://apps.apple.com/us/app/id1531009911)
-  [Check on app](https://apps.apple.com/us/app/id1531009911)
+# [Straight Ur Back](https://apps.apple.com/us/app/id1531009911) 
+<p align="left"> <a href="https://apps.apple.com/us/app/id1531009911" download><img src="https://user-images.githubusercontent.com/33416429/92803227-11456700-f36c-11ea-9d0a-f51c0e848163.png" width="150" ></a>
+</p>
 Straight Ur Back is an application that reminds you to keep your back straight. You can choose a time interval and how often you want to receive notifications. 
 
 * MVP (Model-View-Presenter) architecture
