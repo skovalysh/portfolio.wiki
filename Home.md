@@ -13,6 +13,21 @@ ZNO Test is my pet-project that im working on right now. It is an application fo
 
 </p>
 
+# [Straight Ur Back](https://apps.apple.com/us/app/id1531009911)
+  [Check on app](https://apps.apple.com/us/app/id1531009911)
+Straight Ur Back is an application that reminds you to keep your back straight. You can choose a time interval and how often you want to receive notifications. 
+
+* MVP (Model-View-Presenter) architecture
+* Firebase Analytics
+* UserDefaults
+* Local Notifications
+* Fully programmatically UI 
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/33416429/92800949-05f13c00-f36a-11ea-8d58-513b0d759c96.jpg" width="230" title="StraightUrBack">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://user-images.githubusercontent.com/33416429/92800926-02f64b80-f36a-11ea-9213-904f52359a83.jpg" width="230" title="StraightUrBack">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://user-images.githubusercontent.com/33416429/92800943-0558a580-f36a-11ea-94b6-15d054a5e51f.jpg" width="230" title="StraightUrBack">
+
+</p>
+
 # [GitHub Profiles](https://github.com/skovalysh/GitHubProfiles)
 GitHub Profiles is an MVC practice project.
 GitHub Profiles is an application where users can search for a GitHub account and view its followers, GitHub profile, and various info.
