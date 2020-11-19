@@ -53,6 +53,7 @@ Take-home project for one of the companies that I applied for a job.
 # [GitHub Profiles](https://github.com/skovalysh/GitHubProfiles)
 <p align="left"> <a href="https://github.com/skovalysh/GitHubProfiles"> <img src="https://user-images.githubusercontent.com/33416429/92813512-27f0bb80-f376-11ea-8562-ee2b3e416aec.png" width="150" ></a>
 </p>
+Sean Allen's iOS Course Project. 
 GitHub Profiles is an MVC practice project.
 GitHub Profiles is an application where users can search for a GitHub account and view its followers, GitHub profile, and various info.
 The user can save his favorite GitHub accounts and have access to them through the Favorites tab.
